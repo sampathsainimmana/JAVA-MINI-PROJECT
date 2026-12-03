@@ -41,6 +41,26 @@ A menu-driven Java console application for managing common office activities.
    java Office
    ```
 
+## Screenshots
+
+Here are screenshots showing the application running in the terminal.
+
+| Output 1 | Output 2 |
+|---|---|
+| ![Output 1](screenshots/Screenshot%202026-12-02%20212459.png) | ![Output 2](screenshots/Screenshot%202026-12-02%20212527.png) |
+
+| Output 3 | Output 4 |
+|---|---|
+| ![Output 3](screenshots/Screenshot%202026-12-02%20212636.png) | ![Output 4](screenshots/Screenshot%202026-12-02%20212702.png) |
+
+| Output 5 | Output 6 |
+|---|---|
+| ![Output 5](screenshots/Screenshot%202026-12-02%20212729.png) | ![Output 6](screenshots/Screenshot%202026-12-02%20212740.png) |
+
+| Output 7 | Output 8 |
+|---|---|
+| ![Output 7](screenshots/Screenshot%202026-12-02%20212759.png) | |
+
 ## Notes
 
 - The application currently stores data in memory using ArrayList. Records are cleared when the program exits.
@@ -54,5 +74,13 @@ A menu-driven Java console application for managing common office activities.
 ```text
 java-mini-project/
 ├── Office.java
-└── README.md
+├── README.md
+└── screenshots/
+    ├── Screenshot 2026-12-02 212459.png
+    ├── Screenshot 2026-12-02 212527.png
+    ├── Screenshot 2026-12-02 212636.png
+    ├── Screenshot 2026-12-02 212702.png
+    ├── Screenshot 2026-12-02 212729.png
+    ├── Screenshot 2026-12-02 212740.png
+    └── Screenshot 2026-12-02 212759.png
 ```
